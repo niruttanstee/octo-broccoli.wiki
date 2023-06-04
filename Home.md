@@ -15,11 +15,14 @@ A Discord bot developed by @kylejobbins, @niruttanstee, @ashsimmons
 ### List of links:
 * [Bot commands](https://github.com/niruttanstee/octo-broccoli/wiki/Commands)
 * [Official Discord developer's server](https://discord.gg/brMQYxCtGE)
+* [Projects](https://github.com/niruttanstee/octo-broccoli/projects)
+* [Issues](https://github.com/niruttanstee/octo-broccoli/issues)
+
 
 ## Tasks:
-All tasks will be available on the issues tab of the repository. To avoid confusion, tasks and issues will be used interchangeably and are referred to as **work that needs to be completed**.
+All tasks will be available on the projects tab of the repository. To avoid confusion, tasks and issues will be used interchangeably and are referred to as **work that needs to be completed**.
 
-* [See issues tab](https://github.com/niruttanstee/octo-broccoli/issues)
+* [Projects](https://github.com/niruttanstee/octo-broccoli/projects)
 
 ## Milestones: 
 
