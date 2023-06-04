@@ -12,4 +12,17 @@ All tasks will be available on the issues tab of the repository. To avoid confus
 * [See issues tab](https://github.com/niruttanstee/octo-broccoli/issues)
 
 ## Milestones: 
-Reach 500 command calls
+
+### In Discord servers:
+- [ ] In 5 Discord servers
+- [ ] In 10 Discord servers
+- [ ] In 50 Discord servers
+- [ ] In 100 Discord servers
+- [ ] In 1000 Discord servers
+
+
+### Command calls:
+- [ ] Reach 500 command calls
+- [ ] Reach 1000 command calls
+- [ ] Reach 5000 command calls
+- [ ] Reach 10000 command calls
