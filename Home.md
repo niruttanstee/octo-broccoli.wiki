@@ -3,8 +3,18 @@
 ## Summary:
 A Discord bot developed by @kylejobbins, @niruttanstee, @ashsimmons
 
-List of links:
+### Libraries:
+* We're using a Discord API called [Disnake](https://docs.disnake.dev/en/stable/)
+* We'll use [MongoDB](https://www.w3schools.com/python/python_mongodb_getstarted.asp) a non-relational database.
+* Any other libraries suitable for your features.
+
+### At a glance:
+* Using cogs (a way of separating non-related commands into separate files). All command files are located in the `/cogs` folder.
+* Running on a dedicated server environment on the [Pterodactyl](https://pterodactyl.io) panel.
+
+### List of links:
 * [Bot commands](https://github.com/niruttanstee/octo-broccoli/wiki/Commands)
+* [Official Discord developer's server](https://discord.gg/brMQYxCtGE)
 
 ## Tasks:
 All tasks will be available on the issues tab of the repository. To avoid confusion, tasks and issues will be used interchangeably and are referred to as **work that needs to be completed**.
