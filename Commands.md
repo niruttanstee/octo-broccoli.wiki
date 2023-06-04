@@ -1,5 +1,6 @@
 # All commands
 
-## Command section 1
+## Hello
+Ash's first hello world type command for the Discord bot!
 
-## Command section 2
+* `/hello` - responds with "hello <3"
