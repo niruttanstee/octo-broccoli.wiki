@@ -1,7 +1,8 @@
 **Documentation for octo-broccoli pythonic Discord bot.**
 
 ## Summary:
-A Discord bot developed by @kylejobbins, @niruttanstee, @ashsimmons
+A Discord bot
+
 
 ### Libraries:
 * We're using a Discord API called [Disnake](https://docs.disnake.dev/en/stable/)
