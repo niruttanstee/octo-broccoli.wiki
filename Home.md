@@ -15,7 +15,7 @@ A Discord bot developed by @kylejobbins, @niruttanstee, @ashsimmons
 ### List of links:
 * [Bot commands](https://github.com/niruttanstee/octo-broccoli/wiki/Commands)
 * [Official Discord developer's server](https://discord.gg/brMQYxCtGE)
-* [Projects](https://github.com/niruttanstee/octo-broccoli/projects)
+* [Tasks](https://github.com/niruttanstee/octo-broccoli/projects)
 * [Issues](https://github.com/niruttanstee/octo-broccoli/issues)
 
 
