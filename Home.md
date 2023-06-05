@@ -2,7 +2,7 @@
 
 ## Summary:
 ### Important:
-* MongoDB has been set up and requires a token to access. Make sure you fork a new version if you want to use it and DM me for the secret token.
+* MongoDB has been set up and requires a token to access. Make sure you pull a new version if you want to use it and DM me for the secret token.
 
 ### At a glance:
 * Using cogs (a way of separating non-related commands into separate files). All command files are located in the `/cogs` folder.
