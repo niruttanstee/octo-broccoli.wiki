@@ -1,7 +1,8 @@
 **Documentation for octo-broccoli pythonic Discord bot.**
 
 ## Summary:
-A Discord bot
+### IMPORTANT:
+* MongoDB has been setup with a token. Make sure you fork a new version if you want to use it, DM me for the secret token so you can have access.
 
 
 ### Libraries:
