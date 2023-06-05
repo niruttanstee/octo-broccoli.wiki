@@ -8,7 +8,7 @@
 ### Libraries:
 * We're using a Discord API called [Disnake](https://docs.disnake.dev/en/stable/)
 * We'll use [MongoDB](https://www.w3schools.com/python/python_mongodb_getstarted.asp) a non-relational database. Use `pip install pymongo`
-* Any other libraries suitable for your features.
+* Any other libraries suitable for your features, please list it here.
 
 ### At a glance:
 * Using cogs (a way of separating non-related commands into separate files). All command files are located in the `/cogs` folder.
