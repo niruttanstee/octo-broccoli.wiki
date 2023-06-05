@@ -2,7 +2,7 @@
 
 ## Summary:
 ### IMPORTANT:
-* MongoDB has been setup with a token. Make sure you fork a new version if you want to use it, DM me for the secret token so you can have access.
+* MongoDB has been set up and requires a token to access. Make sure you fork a new version if you want to use it and DM me for the secret token.
 
 
 ### Libraries:
