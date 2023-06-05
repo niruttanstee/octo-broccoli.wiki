@@ -1,13 +1,13 @@
 **Documentation for octo-broccoli pythonic Discord bot.**
 
 ## Summary:
-### IMPORTANT:
+### Important:
 * MongoDB has been set up and requires a token to access. Make sure you fork a new version if you want to use it and DM me for the secret token.
 
 
 ### Libraries:
 * We're using a Discord API called [Disnake](https://docs.disnake.dev/en/stable/)
-* We'll use [MongoDB](https://www.w3schools.com/python/python_mongodb_getstarted.asp) a non-relational database.
+* We'll use [MongoDB](https://www.w3schools.com/python/python_mongodb_getstarted.asp) a non-relational database. Use `pip install pymongo`
 * Any other libraries suitable for your features.
 
 ### At a glance:
