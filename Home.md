@@ -31,19 +31,3 @@ When either of the functions runs, the API sends an `interaction object` (the us
 All tasks will be available on the projects tab of the repository. To avoid confusion, tasks and issues will be used interchangeably and are referred to as **work that needs to be completed**.
 
 * [Projects](https://github.com/niruttanstee/octo-broccoli/projects)
-
-## Milestones: 
-
-### In Discord servers:
-- [ ] In 5 Discord servers
-- [ ] In 10 Discord servers
-- [ ] In 50 Discord servers
-- [ ] In 100 Discord servers
-- [ ] In 1000 Discord servers
-
-
-### Command calls:
-- [ ] Reach 500 command calls
-- [ ] Reach 1000 command calls
-- [ ] Reach 5000 command calls
-- [ ] Reach 10000 command calls
